@@ -67,7 +67,7 @@ services:
       # - /path/to/root_ca.crt:/usr/local/share/ca-certificates/root_ca.crt
     networks:
       - default
-      - caddy-komodo
+      - proxy-net
 
   ## Deploy Periphery container using this block,
   ## or deploy the Periphery binary with systemd using
@@ -109,6 +109,7 @@ volumes:
   keys:
 
 networks:
-  caddy-komodo:
-    name: caddy-komodo
+  default:
+  proxy-net:
+    name: proxy-net
     external: true
